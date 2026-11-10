@@ -68,7 +68,7 @@ There's some placeholder content I still need to sort out:
 - **Contact info** — double-check `contactInfo` and `socialLinks` in the data file. The contact form is `mailto:` only; it never sends anything to a server.
 - **Profile photo** — swap `public/images/me-1.jpeg` for my real portrait, or update `personalInfo.profileImage`.
 - **Project screenshots** — the cards use `public/images/*.png`. Replace them with real screenshots and keep the `image` paths in the data file in sync.
-- **Resume** — drop my resume at `public/resume.pdf` and set `personalInfo.resumeUrl` to `"/resume.pdf"` to turn the download button on (it stays disabled while the value is `null`).
+- **Resume** — stored at `public/images/projects/wazida's-resume.pdf` and pointed to by `personalInfo.resumeUrl`; if that file goes missing, the button shows an error toast instead of downloading.
 - **Draft descriptions** — project entries flagged with `detailsAreDraft: true` have placeholder feature/challenge text. I need to rewrite those in my own words before this goes live.
 
 ## Deploying

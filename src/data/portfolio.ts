@@ -103,8 +103,8 @@ export const personalInfo: PersonalInfo = {
         "Outside programming, I enjoy exploring creative ideas and technology, as well as drawing and painting.",
     ],
     profileImage: "/images/me-1.jpeg",
-    resumeUrl: null,
-    resumePlaceholder: "/resume.pdf",
+    resumeUrl: "/images/projects/wazida's-resume.pdf",
+    resumePlaceholder: "/images/projects/wazida's-resume.pdf",
 };
 // ─── Social Links ────────────────────────────────────────────────────────────
 // TODO: Replace placeholder URLs with your real profile links.

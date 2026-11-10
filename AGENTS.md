@@ -3,9 +3,9 @@
 ## Verify before finishing
 
 ```bash
-npm run lint        # eslint flat config; script takes no file args
+npm run lint        # eslint 9 flat config (eslint.config.mjs); lints whole repo — scope with `npm run lint -- <path>`
 npx tsc --noEmit    # there is no `typecheck` script
-npm run build       # required; catches Next.js/cacheComponents errors that tsc misses
+npm run build       # required; runs its own TS check and catches cacheComponents errors tsc misses
 ```
 
 There are no tests or CI workflows.
