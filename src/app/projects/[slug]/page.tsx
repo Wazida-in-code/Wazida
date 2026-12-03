@@ -10,6 +10,7 @@ import {
   FiCheckCircle,
   FiExternalLink,
   FiGithub,
+  FiServer,
   FiTrendingUp,
 } from "react-icons/fi";
 
@@ -89,9 +90,22 @@ async function ProjectDetails({ params }: ProjectPageProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg text-text-secondary transition-all duration-300 hover:bg-navy-800/50 hover:text-blue-bright"
-                aria-label={`View ${project.title} source code on GitHub`}
+                aria-label={`View ${project.title} client source code on GitHub`}
+                title="Client source code"
               >
                 <FiGithub className="h-5 w-5" aria-hidden="true" />
+              </a>
+            )}
+            {project.serverGithubUrl && (
+              <a
+                href={project.serverGithubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg text-text-secondary transition-all duration-300 hover:bg-navy-800/50 hover:text-blue-bright"
+                aria-label={`View ${project.title} server source code on GitHub`}
+                title="Server source code"
+              >
+                <FiServer className="h-5 w-5" aria-hidden="true" />
               </a>
             )}
             <a
@@ -241,7 +255,18 @@ async function ProjectDetails({ params }: ProjectPageProps) {
                   className="flex min-h-11 items-center gap-3 rounded-lg border border-border-subtle bg-navy-700/40 p-3 text-sm text-text-secondary transition-all duration-300 hover:border-blue-electric/30 hover:text-blue-bright"
                 >
                   <FiGithub className="h-4 w-4 shrink-0" aria-hidden="true" />
-                  Source Code
+                  {project.serverGithubUrl ? "Client Source Code" : "Source Code"}
+                </a>
+              )}
+              {project.serverGithubUrl && (
+                <a
+                  href={project.serverGithubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex min-h-11 items-center gap-3 rounded-lg border border-border-subtle bg-navy-700/40 p-3 text-sm text-text-secondary transition-all duration-300 hover:border-blue-electric/30 hover:text-blue-bright"
+                >
+                  <FiServer className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  Server Source Code
                 </a>
               )}
             </section>

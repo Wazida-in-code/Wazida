@@ -53,6 +53,7 @@ export interface Project {
   technologies: string[];
   liveUrl: string;
   githubUrl: string | null;
+  serverGithubUrl?: string | null;
   image: string;
   features: ProjectFeature[];
   challenges: string[];
@@ -180,6 +181,56 @@ export const skillCategories: SkillCategory[] = [
 ];
 // ─── Projects ────────────────────────────────────────────────────────────────
 export const projects: Project[] = [
+    {
+        slug: "booknook",
+        title: "BookNook",
+        description: "A cozy full-stack online library where readers can discover books, add and manage their own collection, borrow titles with return dates, and track their reading journey.",
+        longDescription: "A cozy full-stack online library where readers can discover books, add and manage their own collection, borrow titles with return dates, and track their reading journey.",
+        technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Node.js", "Express", "MongoDB", "Better Auth"],
+        liveUrl: "https://booknook-virid.vercel.app/",
+        githubUrl: "https://github.com/Wazida-in-code/BookNook-Client",
+        serverGithubUrl: "https://github.com/Wazida-in-code/BookNook-Server",
+        image: "/images/BookNook.png",
+        features: [
+            {
+                title: "Explore Books & Categories",
+                description: "Browse the library by category and open detailed pages for each book.",
+            },
+            {
+                title: "Add & Manage Books",
+                description: "Authenticated readers can contribute new books and edit or delete their own additions.",
+            },
+            {
+                title: "Borrow & Return",
+                description: "Borrow available books with specific borrowing and return dates, then mark them as returned.",
+            },
+            {
+                title: "Track My Borrows",
+                description: "Follow the status of every borrowed book from a dedicated My Borrows page.",
+            },
+            {
+                title: "Secure Authentication",
+                description: "Sign up and sign in with Better Auth to keep a personal library and borrowing history.",
+            },
+            {
+                title: "Responsive Interface",
+                description: "A warm, bookish design that stays clear and usable on mobile, tablet, and desktop.",
+            },
+        ],
+        // TODO: Review and edit these draft challenge/improvement descriptions
+        challenges: [
+            "Coordinating authentication and borrow state between the Next.js client and a separate Express API.",
+            "Keeping book availability accurate as books are added, borrowed, returned, edited, and deleted.",
+            "Designing a cozy library interface that stays readable and responsive across every device.",
+        ],
+        futureImprovements: [
+            "Add search and advanced filtering across the full book catalog.",
+            "Send reminders before borrowed books are due.",
+            "Allow readers to write and rate their own reviews.",
+            "Add reading lists and recommendations based on borrowing history.",
+        ],
+        detailsAreDraft: true,
+    },
     {
         slug: "bazardor",
         title: "BazarDor",

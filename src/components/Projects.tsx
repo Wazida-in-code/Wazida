@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { projects } from "@/data/portfolio";
-import { FiArrowRight, FiExternalLink, FiGithub } from "react-icons/fi";
+import { FiArrowRight, FiExternalLink, FiGithub, FiServer } from "react-icons/fi";
 
 export default function Projects() {
   return (
@@ -83,10 +83,23 @@ export default function Projects() {
                       href={project.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label={`View ${project.title} source code on GitHub`}
+                      aria-label={`View ${project.title} client source code on GitHub`}
+                      title="Client source code"
                       className="inline-flex min-h-10 min-w-10 items-center justify-center rounded-lg border border-border-medium text-text-secondary transition-all duration-300 hover:border-blue-electric/40 hover:text-blue-bright"
                     >
                       <FiGithub className="h-4 w-4" aria-hidden="true" />
+                    </a>
+                  )}
+                  {project.serverGithubUrl && (
+                    <a
+                      href={project.serverGithubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`View ${project.title} server source code on GitHub`}
+                      title="Server source code"
+                      className="inline-flex min-h-10 min-w-10 items-center justify-center rounded-lg border border-border-medium text-text-secondary transition-all duration-300 hover:border-blue-electric/40 hover:text-blue-bright"
+                    >
+                      <FiServer className="h-4 w-4" aria-hidden="true" />
                     </a>
                   )}
                 </div>
