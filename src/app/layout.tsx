@@ -12,12 +12,16 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Wazida-M-Esha",
   description:
-    "Portfolio of Wazida Momtaz Esha, a frontend developer passionate about building modern, responsive, and user-friendly web experiences with React, Next.js, and TypeScript.",
+    "Portfolio of Wazida Momtaz Esha, a Junior MERN Stack Developer passionate about building modern, responsive, and user-friendly web experiences with React, Next.js, TypeScript, Node.js, Express.js, and MongoDB.",
   keywords: [
-    "Frontend Developer",
+    "Junior MERN Stack Developer",
+    "MERN Stack",
     "React",
     "Next.js",
     "TypeScript",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
     "Portfolio",
     "Wazida Momtaz Esha",
   ],

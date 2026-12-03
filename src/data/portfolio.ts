@@ -98,13 +98,13 @@ interface ContactInfo {
 export const personalInfo: PersonalInfo = {
     name: "Wazida Momtaz Esha",
     firstName: "Wazida",
-    profession: "Frontend Developer",
+    profession: "Junior MERN Stack Developer",
     tagline: "Building Modern & User-Friendly Web Experiences",
-    heroIntro: "I'm passionate about building responsive, accessible, and user-friendly web applications. I enjoy turning ideas into clean digital experiences using modern frontend technologies.",
+    heroIntro: "I'm passionate about building responsive, accessible, and user-friendly web applications. I enjoy turning ideas into clean digital experiences, from polished frontend interfaces to reliable backend APIs.",
     aboutText: [
-        "Hi! I'm Wazida, working toward becoming a skilled frontend developer. My programming journey has grown into an interest in building modern websites and interactive web applications.",
-        "I enjoy creating responsive user interfaces, solving coding problems, exploring new technologies, and turning creative ideas into functional products.",
-        "I'm continuously improving my skills in JavaScript, React, Next.js, TypeScript, and modern styling techniques. My long-term goal is to grow into a full-stack developer and build useful digital experiences.",
+        "Hi! I'm Wazida, a Junior MERN Stack Developer. My programming journey has grown into an interest in building modern websites, interactive web applications, and the backend services that power them.",
+        "I enjoy creating responsive user interfaces, building REST APIs, solving coding problems, exploring new technologies, and turning creative ideas into functional products.",
+        "I'm continuously improving my skills in JavaScript, React, Next.js, TypeScript, Node.js, Express.js, MongoDB, and modern styling techniques. My long-term goal is to grow into a well-rounded full-stack developer and build useful digital experiences.",
         "Outside programming, I enjoy exploring creative ideas and technology, as well as drawing and painting.",
     ],
     profileImage: "/images/me-1.jpeg",

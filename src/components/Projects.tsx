@@ -16,7 +16,7 @@ export default function Projects() {
           </h2>
           <p className="mt-4 text-text-secondary max-w-2xl mx-auto">
             A selection of projects I&apos;ve built while learning and growing as
-            a frontend developer.
+            a Junior MERN Stack Developer.
           </p>
         </div>
 
