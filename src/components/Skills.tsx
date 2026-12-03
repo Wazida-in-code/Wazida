@@ -1,8 +1,8 @@
 import { skillCategories } from "@/data/portfolio";
 import type { SkillIconName } from "@/data/portfolio";
-import { SiHtml5, SiCss, SiJavascript, SiTypescript, SiReact, SiNextdotjs, SiTailwindcss, SiGit, SiGithub, SiPython, SiMongodb, } from "react-icons/si";
+import { SiHtml5, SiCss, SiJavascript, SiTypescript, SiReact, SiNextdotjs, SiTailwindcss, SiGit, SiGithub, SiPython, SiMongodb, SiNodedotjs, SiExpress, SiBetterauth } from "react-icons/si";
 import { SiDaisyui, SiShadcnui } from "react-icons/si";
-import { FiBox, FiCpu } from "react-icons/fi";
+import { FiBox, FiCpu, FiServer } from "react-icons/fi";
 import { VscVscode } from "react-icons/vsc";
 import type { IconType } from "react-icons";
 // Map icon identifiers from portfolio data to actual icon components
@@ -23,6 +23,10 @@ const skillIcons: Record<SkillIconName, IconType> = {
   antigravity: FiCpu,
   python: SiPython,
   mongodb: SiMongodb,
+  nodejs: SiNodedotjs,
+  express: SiExpress,
+  restapi: FiServer,
+  betterauth: SiBetterauth,
 };
 
 function SkillIcon({

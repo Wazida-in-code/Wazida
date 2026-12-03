@@ -20,7 +20,11 @@ export type SkillIconName =
   | "vscode"
   | "antigravity"
   | "python"
-  | "mongodb";
+  | "mongodb"
+  | "nodejs"
+  | "express"
+  | "restapi"
+  | "betterauth";
 
 export interface SocialLink {
   name: string;
@@ -160,6 +164,16 @@ export const skillCategories: SkillCategory[] = [
             { name: "DaisyUI", icon: "daisyui" },
             { name: "Hero UI", icon: "heroui" },
             { name: "shadcn", icon: "shadcn" },
+        ],
+    },
+    {
+        title: "Backend Development",
+        skills: [
+            { name: "Node.js", icon: "nodejs" },
+            { name: "Express.js", icon: "express" },
+            { name: "MongoDB", icon: "mongodb" },
+            { name: "REST APIs", icon: "restapi" },
+            { name: "Better Auth", icon: "betterauth" },
         ],
     },
     {
