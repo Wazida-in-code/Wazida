@@ -1,7 +1,9 @@
 import { Inter } from "next/font/google";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import SparkEffect from "@/components/SparkEffect";
 import "./globals.css";
+import CursorSpark from "@/components/cursorSpark";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -35,6 +37,8 @@ export default function RootLayout({
   return (
     <html lang="en" className={inter.variable}>
       <body className="min-h-screen bg-navy-950 text-text-primary font-sans antialiased">
+        <SparkEffect />
+        <CursorSpark />
         {children}
       </body>
     </html>
