@@ -24,7 +24,7 @@ export default function About() {
           {/* ─── Left: Photo + Highlights ─── */}
           <div className="lg:col-span-2 flex flex-col items-center gap-8">
             {/* Photo */}
-            <div className="relative w-56 h-56 sm:w-64 sm:h-64 rounded-2xl overflow-hidden border border-border-medium bg-navy-800">
+            <div className="hidden lg:block relative w-56 h-56 sm:w-64 sm:h-64 rounded-2xl overflow-hidden border border-border-medium bg-navy-800">
               <Image src={personalInfo.profileImage} alt={`${personalInfo.name} — About`} fill className="object-cover object-center" sizes="(max-width: 640px) 224px, 256px"/>
             </div>
 
