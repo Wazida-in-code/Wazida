@@ -257,6 +257,85 @@ body {
 .delay-500 { animation-delay: 0.5s; }
 .delay-600 { animation-delay: 0.6s; }
 
+/* ─── Welcome Card ────────────────────────────────────────────────────────── */
+
+/* Greeting shown on every page load: a glowing stem drops from the navbar,
+   the panel unfolds beneath it and sways gently like a monkey hanging from
+   a branch, rests for ~4 seconds, then folds back up. Timings are mirrored
+   by the hide timer in WelcomeMessage.tsx. The media query at the end
+   disables all of it for prefers-reduced-motion. */
+
+/* Stem drops first so the panel can unfold at its end. */
+@keyframes welcome-stem-drop {
+  0% { opacity: 0; transform: scaleY(0); }
+  5% { opacity: 1; transform: scaleY(1); }
+  90% { opacity: 1; transform: scaleY(1); }
+  100% { opacity: 0; transform: scaleY(0); }
+}
+
+@keyframes welcome-grow-fold {
+  0%, 4% { opacity: 0; transform: scaleY(0); }
+  12% { opacity: 1; transform: scaleY(1.03); }
+  15% { opacity: 1; transform: scaleY(1); }
+  88% { opacity: 1; transform: scaleY(1); }
+  100% { opacity: 0; transform: scaleY(0); }
+}
+
+/* Text fades in once the panel has unfolded and out as it folds away. */
+@keyframes welcome-text-fade {
+  0%, 9% { opacity: 0; }
+  15%, 88% { opacity: 1; }
+  97%, 100% { opacity: 0; }
+}
+
+@keyframes welcome-twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+
+/* Gentle pendulum sway around the point where the stem meets the navbar. */
+@keyframes welcome-sway {
+  0%, 100% { transform: rotate(-1.4deg); }
+  50% { transform: rotate(1.4deg); }
+}
+
+.welcome-hang {
+  transform-origin: top center;
+  animation: welcome-sway 3.6s ease-in-out infinite;
+}
+
+.welcome-stem {
+  transform-origin: top center;
+  animation: welcome-stem-drop 5.2s ease-out both;
+}
+
+.welcome-surface {
+  transform-origin: top center;
+  animation:
+    welcome-grow-fold 5.2s ease-out both,
+    pulse-glow 3s ease-in-out infinite;
+}
+
+.welcome-text {
+  animation: welcome-text-fade 5.2s ease-out both;
+}
+
+.welcome-sparkle {
+  animation: welcome-twinkle 1.8s ease-in-out infinite;
+}
+
+/* Reduced motion: show the card statically — no dropping, unfolding,
+   swaying, or twinkling. */
+@media (prefers-reduced-motion: reduce) {
+  .welcome-hang,
+  .welcome-stem,
+  .welcome-surface,
+  .welcome-text,
+  .welcome-sparkle {
+    animation: none;
+  }
+}
+
 /* ─── Gradient Text ───────────────────────────────────────────────────────── */
 
 .text-gradient {

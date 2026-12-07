@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
+import WelcomeMessage from "@/components/WelcomeMessage";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Education from "@/components/Education";
@@ -16,6 +17,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
+      <WelcomeMessage />
       <main>
         <Hero />
         <div className="section-divider" />
