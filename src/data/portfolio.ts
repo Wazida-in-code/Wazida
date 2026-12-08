@@ -246,6 +246,57 @@ export const projects: Project[] = [
         detailsAreDraft: true,
     },
     {
+        slug: "mentorlagbe",
+        title: "MentorLagbe",
+        titleBangla: "মেন্টর লাগবে",
+        description: "A full-stack online tutoring platform that connects students with qualified tutors — covering tuition discovery, applications, admin approval, and secure Stripe payments.",
+        longDescription: "A full-stack online tutoring platform designed to connect students with qualified tutors. Students can explore tuition opportunities, apply with their preferred schedules, track application status, and pay securely through Stripe, while tutors publish and manage tuition posts and administrators moderate users, posts, and transactions from a dedicated dashboard.",
+        technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "shadcn/ui", "Node.js", "Express", "MongoDB", "Better Auth", "Stripe"],
+        liveUrl: "https://mentorlagbe-omega.vercel.app/",
+        githubUrl: "https://github.com/Wazida-in-code/MentorLagbe-client",
+        serverGithubUrl: "https://github.com/Wazida-in-code/MentorLagbe-server",
+        image: "/images/MentorLagbe.png",
+        features: [
+            {
+                title: "Tuition Discovery & Search",
+                description: "Students browse available tuition opportunities and filter them by subject, location, and schedule preferences.",
+            },
+            {
+                title: "Applications & Status Tracking",
+                description: "Students apply for tuitions with preferred schedules and personal notes, then follow every application's progress.",
+            },
+            {
+                title: "Secure Stripe Payments",
+                description: "Payments are handled through Stripe Checkout, with a full transaction history for each student.",
+            },
+            {
+                title: "Tutor Dashboard",
+                description: "Tutors create, publish, edit, activate, or close tuition posts and review incoming student applications.",
+            },
+            {
+                title: "Admin Moderation",
+                description: "Administrators manage registered users, approve or reject tuition posts, and monitor platform transactions and statistics.",
+            },
+            {
+                title: "Modern Auth & UI",
+                description: "Better Auth secures student, tutor, and admin roles behind a responsive interface built with shadcn/ui and Tailwind CSS.",
+            },
+        ],
+        // TODO: Review and edit these draft challenge/improvement descriptions
+        challenges: [
+            "Coordinating three roles (student, tutor, and admin) with different permissions across a Next.js client and an Express API.",
+            "Integrating Stripe Checkout and keeping payment and transaction records consistent with application state.",
+            "Designing separate dashboards for tutors and admins without duplicating UI logic or losing clarity.",
+        ],
+        futureImprovements: [
+            "Add real-time notifications for application status changes.",
+            "Add in-app messaging between students and tutors.",
+            "Show tutor reviews and ratings to help students choose.",
+            "Build a tuition recommendation system based on search and application history.",
+        ],
+        detailsAreDraft: true,
+    },
+    {
         slug: "bazardor",
         title: "BazarDor",
         titleBangla: "বাজার দর",
