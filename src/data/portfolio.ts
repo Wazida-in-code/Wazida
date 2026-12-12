@@ -100,11 +100,11 @@ export const personalInfo: PersonalInfo = {
     firstName: "Wazida",
     profession: "Junior MERN Stack Developer",
     tagline: "Building Modern & User-Friendly Web Experiences",
-    heroIntro: "I'm passionate about building responsive, accessible, and user-friendly web applications. I enjoy turning ideas into clean digital experiences, from polished frontend interfaces to reliable backend APIs.",
+    heroIntro: "I'm passionate about building responsive, accessible, and user-friendly web applications with the MERN stack — from polished React and Next.js frontends to reliable Node.js, Express, and MongoDB backends.",
     aboutText: [
         "Hi! I'm Wazida, a Junior MERN Stack Developer. My programming journey has grown into an interest in building modern websites, interactive web applications, and the backend services that power them.",
         "I enjoy creating responsive user interfaces, building REST APIs, solving coding problems, exploring new technologies, and turning creative ideas into functional products.",
-        "I'm continuously improving my skills in JavaScript, React, Next.js, TypeScript, Node.js, Express.js, MongoDB, and modern styling techniques. My long-term goal is to grow into a well-rounded full-stack developer and build useful digital experiences.",
+        "I'm continuously improving my skills across the MERN stack — MongoDB, Express.js, React, and Next.js — along with TypeScript, Node.js, and modern styling techniques. My long-term goal is to grow into a well-rounded full-stack developer and build useful digital experiences.",
         "Outside programming, I enjoy exploring creative ideas and technology, as well as drawing and painting.",
     ],
     profileImage: "/images/me-1.jpeg",
@@ -112,7 +112,6 @@ export const personalInfo: PersonalInfo = {
     resumePlaceholder: "/images/projects/wazida's-resume.pdf",
 };
 // ─── Social Links ────────────────────────────────────────────────────────────
-// TODO: Replace placeholder URLs with your real profile links.
 export const socialLinks: SocialLink[] = [
     {
         name: "GitHub",
@@ -123,7 +122,6 @@ export const socialLinks: SocialLink[] = [
         name: "LinkedIn",
         url: "https://www.linkedin.com/in/wazida-momtaz-esha2712",
         icon: "linkedin",
-        placeholder: "Add your LinkedIn profile URL in src/data/portfolio.ts",
     },
 ];
 // ─── Contact Info ────────────────────────────────────────────────────────────
@@ -189,7 +187,6 @@ export const skillCategories: SkillCategory[] = [
         title: "Additional Knowledge",
         skills: [
             { name: "Python", icon: "python" },
-            { name: "MongoDB", icon: "mongodb" },
         ],
     },
 ];
